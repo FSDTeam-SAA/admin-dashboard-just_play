@@ -24,7 +24,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-config.bat
 
 # OS metadata
 .DS_Store
+
+# env files (secrets) - restored after malware removed the rule
+.env
+.env.*
+!.env.example
